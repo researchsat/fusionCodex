@@ -1,0 +1,4 @@
+[mcp_servers.autodesk-fusion]
+url = "http://127.0.0.1:27182/mcp"
+startup_timeout_sec = 20
+tool_timeout_sec = 180

@@ -1,0 +1,15 @@
+local-data/
+02_Blender_References/*
+!02_Blender_References/Blender_Reference_Index.md
+__pycache__/
+.DS_Store
+.env*
+.venv/
+*.blend*
+*.f3d
+*.f3z
+*.step
+*.stp
+*.stl
+*.obj
+*.glb

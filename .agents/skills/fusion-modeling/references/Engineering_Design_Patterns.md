@@ -1,0 +1,21 @@
+# Engineering Design Patterns
+
+Use these proposed patterns as starting points. Size features from the actual package, loads, process, and hardware. Apply [Manufacturing Guidelines](Manufacturing_Guidelines.md) and record evidence in [Validation Checklist](Validation_Checklist.md).
+
+| Pattern | Parametric construction | Inputs and checks |
+|---|---|---|
+| Enclosure and lid | Define the external envelope, split plane and pull or opening direction. Build separate lid and base components. Drive lip, ledge, gasket land and stops from section geometry. | Check seams, wall transitions, engagement, installation sequence and tool access. Use gasket manufacturer compression limits when sealing is required. Verify ingress performance separately. |
+| PCB or internal module | Locate the envelope from functional datums. Place hole centers from the controlled board drawing. Drive standoffs, connector openings and clearance envelopes from the same interface layout. | Include board thickness, both-side keepouts, screw head, mating connector, cable bend radius and board insertion sweep. Evaluate board deflection and tolerance at mounts that can fight each other. |
+| Bosses and fasteners | Use concentric profiles for boss and pilot or a hole feature for the selected hardware. Use a pattern only where the mounting layout is actually regular. Model fasteners in simplified form using critical envelopes. | Confirm hardware part number, engagement, seating, driver access, boss strength and bottoming clearance. Obtain pilot and installation dimensions for the specific insert or screw and material. |
+| Ribs and gussets | Define a load path to a wall or support. Build ribs from a centerline or controlled web profile, then add root blends and process features. | Check stress concentrations, sink risk on visible molded faces, access and local wall section. Establish material/process-specific dimensions. |
+| Snap fit | Separate locating, retention and travel-stop features where feasible. Drive beam geometry, hook engagement and assembly deflection from explicit parameters. Add a lead-in and a release path if required. | Check insertion force, peak strain, creep, fatigue and worst-case engagement at operating conditions. Verify with analysis and representative cycle tests. |
+| Pin hinge | Drive knuckles, bores and stops from a shared hinge axis. Model independent parts and constrain allowed rotation with an assembly joint where supported. | Check pin retention, axial play, access, stop loads and swept clearance across the operating range. |
+| Living hinge | Build the flexure with controlled section and transitions as a process-specific feature. | Confirm resin, hinge section, flow orientation and cycle life with the molder. Validate molded samples. |
+| Ventilation | Establish inlet, outlet, keepouts and expected flow path. Pattern openings from a controlled boundary and pitch. Compute open area from the resulting geometry. | Evaluate airflow, pressure loss, thermal performance, finger/foreign-object access, noise and ingress as required. Prototype or analyze against measurable targets. |
+| Alignment and assembly | Use locating faces, pins, slots, stops or asymmetric features to control orientation. Choose which features locate and which clamp. | Check insertion order, tolerance accumulation, misassembly, torque reaction and service removal. |
+
+## Example starting plan
+
+For a four-boss electronics enclosure, use the PCB hole coordinates in its drawing as the mounting layout. Build the tray from envelope and wall parameters, then join the four boss features to the tray and cut or place the selected hole geometry. Add the lid and explicit PCB, connector, and tool envelopes. Check the worst-case mounting alignment, screw engagement, connector insertion path, and lid closure. If pitch changes independently on the PCB, test both axes and restore the nominal model.
+
+Supplier sources for boss geometry, draft implications, and threaded insert interfaces. [Protolabs boss design](https://www.protolabs.com/en-gb/resources/design-tips/choosing-the-right-boss-for-your-part-design/) · [SPIROL insert-hole design](https://www.spirol.com/resources/white-papers/how-to-design-the-proper-hole-for-heat-ultrasonic-inserts/)

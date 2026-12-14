@@ -1,0 +1,79 @@
+[
+  {
+    "path": "textures/Terlenka_2K/terlenka_2k.blend",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/blend/2k/terlenka/terlenka_2k.blend",
+    "bytes": 220306,
+    "checksum": "571ad817bcf2ee857a10fba7ef520431",
+    "algorithm": "md5"
+  },
+  {
+    "path": "textures/Terlenka_2K/textures/terlenka_anisotropy_rotation_2k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/terlenka/terlenka_anisotropy_rotation_2k.png",
+    "bytes": 8186862,
+    "checksum": "1cabdba8db30f9b43bddbcc10d575b13",
+    "algorithm": "md5"
+  },
+  {
+    "path": "textures/Terlenka_2K/textures/terlenka_anisotropy_strength_2k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/terlenka/terlenka_anisotropy_strength_2k.png",
+    "bytes": 8211531,
+    "checksum": "9638b53eb1278a4ac26aea0fc0ca5d00",
+    "algorithm": "md5"
+  },
+  {
+    "path": "textures/Terlenka_2K/textures/terlenka_diff_2k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terlenka/terlenka_diff_2k.jpg",
+    "bytes": 3431365,
+    "checksum": "e700ed70868589a6e48d7044eb480b67",
+    "algorithm": "md5"
+  },
+  {
+    "path": "textures/Terlenka_2K/textures/terlenka_disp_2k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/terlenka/terlenka_disp_2k.png",
+    "bytes": 7983035,
+    "checksum": "8c4ccdc7675d945896c0f975ce559532",
+    "algorithm": "md5"
+  },
+  {
+    "path": "textures/Terlenka_2K/textures/terlenka_metal_2k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/2k/terlenka/terlenka_metal_2k.exr",
+    "bytes": 3323674,
+    "checksum": "09c766de2f21f2b9cec6692dc2b475c9",
+    "algorithm": "md5"
+  },
+  {
+    "path": "textures/Terlenka_2K/textures/terlenka_nor_gl_2k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/2k/terlenka/terlenka_nor_gl_2k.exr",
+    "bytes": 8513602,
+    "checksum": "5ca6c7489a0274225209c0d3eb414b69",
+    "algorithm": "md5"
+  },
+  {
+    "path": "textures/Terlenka_2K/textures/terlenka_rough_2k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/2k/terlenka/terlenka_rough_2k.exr",
+    "bytes": 3567668,
+    "checksum": "abb95ead6d2edb1cae3b454135d905e5",
+    "algorithm": "md5"
+  },
+  {
+    "path": "textures/Terlenka_2K/textures/terlenka_spec_ior_2k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/terlenka/terlenka_spec_ior_2k.png",
+    "bytes": 8041887,
+    "checksum": "5fe38b5e37ca2001026cbbd37a100db0",
+    "algorithm": "md5"
+  },
+  {
+    "path": "lighting/studio_small_08_2k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/2k/studio_small_08_2k.exr",
+    "bytes": 3766354,
+    "checksum": "848c5313b410ac47bdab013b7aa0deec",
+    "algorithm": "md5"
+  },
+  {
+    "path": "models/BoomBox.glb",
+    "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/BoomBox/glTF-Binary/BoomBox.glb",
+    "bytes": 10614184,
+    "checksum": "f8b918445ebdd006768232205a62f5182d2208ca57f84c6ccc084943c0bc8f15",
+    "algorithm": "sha256"
+  }
+]

@@ -1,0 +1,401 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-04",
+  "purpose": "Seed catalog for Codex Fusion parametric design and engineering. It contains references, not CAD assets.",
+  "status_definitions": {
+    "verified_source": "Primary source and stated scope reviewed. Asset, permissions for the specific job, and local runtime may still require checks.",
+    "unverified_candidate": "Lead from prior research. Verify page, license, files, editability and relevance before use.",
+    "proposed_default": "Project convention to confirm or adapt. Carries no engineering authority."
+  },
+  "local_catalog": {
+    "status": "proposed_default",
+    "root": "~/Documents/Fusion Engineering Agent/",
+    "raw_datasets": "01_Datasets/",
+    "database": "02_Reference_Catalog/reference_library.sqlite",
+    "installed_or_indexed": false,
+    "lookup": [
+      "Confirm job-specific permission.",
+      "Filter by operation, part/interface category and fidelity required.",
+      "Review three to five assets where available against source metadata and geometry.",
+      "Record reference IDs, decisions and validation gaps."
+    ],
+    "record_fields": {
+      "source": [
+        "reference_id",
+        "release",
+        "model_id",
+        "source_url",
+        "license_id",
+        "source_units",
+        "retrieved_on",
+        "source_relative_paths",
+        "file_hashes"
+      ],
+      "derived": [
+        "operation_sequence",
+        "feature_count",
+        "sketch_count",
+        "geometry_tags",
+        "part_class",
+        "size_mm",
+        "complexity",
+        "derivation_method"
+      ],
+      "review": [
+        "sample_status",
+        "fusion_build",
+        "file_formats_verified",
+        "editable_scope",
+        "engineering_validation",
+        "notes"
+      ]
+    },
+    "unknown_value": null
+  },
+  "licenses": [
+    {
+      "id": "gallery-data",
+      "title": "Fusion 360 Gallery Dataset License",
+      "url": "https://github.com/AutodeskAILab/Fusion360GalleryDataset/blob/master/LICENSE.md",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "scope": "Non-commercial research only. Entire dataset redistribution is prohibited. Sharing portions or modifications is conditional. Review terms before sharing data, including hosted uploads. Preserve applicable attribution and consult dataset citations. Review tool code terms separately."
+    }
+  ],
+  "references": [
+    {
+      "id": "gallery-reconstruction",
+      "title": "Fusion 360 Gallery Reconstruction",
+      "kind": "research_dataset",
+      "url": "https://github.com/AutodeskAILab/Fusion360GalleryDataset/blob/master/docs/reconstruction.md",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Sketch and extrusion history for construction strategy.",
+      "release": "r1.0.1",
+      "published_counts": {
+        "sequences": 8625
+      },
+      "tags": [
+        "sketch",
+        "extrude",
+        "join",
+        "cut"
+      ],
+      "license_id": "gallery-data",
+      "sample_status": "not_inspected",
+      "acquisition_url": "https://github.com/AutodeskAILab/Fusion360GalleryDataset#download",
+      "documented_units": {
+        "length": "cm",
+        "angle": "rad"
+      },
+      "representations": [
+        "JSON",
+        "STEP",
+        "SMT",
+        "OBJ",
+        "PNG"
+      ]
+    },
+    {
+      "id": "gallery-assembly",
+      "title": "Fusion 360 Gallery Assembly",
+      "kind": "research_dataset",
+      "url": "https://github.com/AutodeskAILab/Fusion360GalleryDataset/blob/master/docs/assembly.md",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Occurrence hierarchy, poses and part interfaces.",
+      "release": null,
+      "published_counts": {
+        "assemblies": 8251,
+        "parts": 154468
+      },
+      "tags": [
+        "assembly",
+        "occurrences",
+        "contacts"
+      ],
+      "license_id": "gallery-data",
+      "sample_status": "not_inspected",
+      "acquisition_url": "https://github.com/AutodeskAILab/Fusion360GalleryDataset#download",
+      "retrieval_instructions": "https://github.com/AutodeskAILab/Fusion360GalleryDataset/blob/master/tools/assembly_download/README.md"
+    },
+    {
+      "id": "gallery-joints",
+      "title": "Fusion 360 Gallery Assembly Joint",
+      "kind": "research_dataset",
+      "url": "https://github.com/AutodeskAILab/Fusion360GalleryDataset/blob/master/docs/assembly_joint.md",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Joint definitions, degrees of freedom, and limits where available.",
+      "release": "j1.0.0",
+      "published_counts": {
+        "joints": 32148,
+        "parts": 23029
+      },
+      "tags": [
+        "joints",
+        "motion"
+      ],
+      "license_id": "gallery-data",
+      "sample_status": "not_inspected",
+      "acquisition_url": "https://github.com/AutodeskAILab/Fusion360GalleryDataset#download"
+    },
+    {
+      "id": "gallery-segmentation",
+      "title": "Fusion 360 Gallery Segmentation",
+      "kind": "research_dataset",
+      "url": "https://github.com/AutodeskAILab/Fusion360GalleryDataset/blob/master/docs/segmentation.md",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Face labels for recognizing modeling operations.",
+      "release": "s2.0.1",
+      "published_counts": {
+        "parts": 35680
+      },
+      "tags": [
+        "b-rep",
+        "face-labels"
+      ],
+      "license_id": "gallery-data",
+      "sample_status": "not_inspected",
+      "acquisition_url": "https://github.com/AutodeskAILab/Fusion360GalleryDataset#download"
+    },
+    {
+      "id": "gallery-tools",
+      "title": "Autodesk Gallery Dataset Tools",
+      "kind": "research_software",
+      "url": "https://github.com/AutodeskAILab/Fusion360GalleryDataset/blob/master/tools/README.md",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Inspect Autodesk's reconstruction and assembly utilities.",
+      "runtime_status": "not_tested",
+      "tool_license_status": "check_per_tool"
+    },
+    {
+      "id": "fusion-units",
+      "title": "Fusion API units",
+      "kind": "api_documentation",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-360-API/files/Units_UM.htm",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Convert units at data and API boundaries."
+    },
+    {
+      "id": "fusion-parametrics",
+      "title": "Fusion UserParameters.add",
+      "kind": "api_documentation",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-360-API/files/fusion_UserParameters_add.htm",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Create named parameters with units and expressions."
+    },
+    {
+      "id": "fusion-extrude",
+      "title": "Fusion ExtrudeFeatureInput",
+      "kind": "api_documentation",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-360-API/files/fusion_ExtrudeFeatureInput.htm",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Use current extrude extent and operation APIs."
+    },
+    {
+      "id": "fusion-mcp",
+      "title": "Autodesk Fusion MCP overview",
+      "kind": "api_documentation",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-MCP/files/FMCP-OVERVIEW.htm",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Identify the correct integration. Discover tools live.",
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "asme-gdt",
+      "title": "ASME Y14 catalog",
+      "kind": "standards_catalog",
+      "url": "https://www.asme.org/codes-standards/y14-standards",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Identify the Y14.5 standard. Obtain its controlled text when specified.",
+      "review_scope": "public_catalog"
+    },
+    {
+      "id": "protolabs-molding",
+      "title": "Protolabs moldability toolkit",
+      "kind": "supplier_guidance",
+      "url": "https://www.protolabs.com/resources/design-for-moldability-toolkit/",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Draft, section thickness and tooling review. Confirm limits with the selected molder."
+    },
+    {
+      "id": "protolabs-cnc",
+      "title": "Protolabs CNC milling guidelines",
+      "kind": "supplier_guidance",
+      "url": "https://www.protolabs.com/services/cnc-machining/cnc-milling/design-guidelines/",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Tool access and machining feasibility for the selected supplier."
+    },
+    {
+      "id": "protolabs-sheet",
+      "title": "Protolabs sheet-metal guidelines",
+      "kind": "supplier_guidance",
+      "url": "https://www.protolabs.com/services/sheet-metal-fabrication/design-guidelines/",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Bend and feature feasibility. Obtain the selected shop's bend rules."
+    },
+    {
+      "id": "prusa-fff",
+      "title": "Prusa modeling for 3D printing",
+      "kind": "manufacturer_guidance",
+      "url": "https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "FFF orientation, support and fit review. Calibrate on the target system."
+    },
+    {
+      "id": "spirol-inserts",
+      "title": "SPIROL insert-hole design",
+      "kind": "manufacturer_guidance",
+      "url": "https://www.spirol.com/resources/white-papers/how-to-design-the-proper-hole-for-heat-ultrasonic-inserts/",
+      "status": "verified_source",
+      "checked_on": "2026-12-04",
+      "intended_use": "Use selected insert series and material for pilot-hole and installation criteria."
+    },
+    {
+      "id": "printables-577787",
+      "title": "Universal parametric box with lid",
+      "kind": "community_model",
+      "url": "https://www.printables.com/model/577787-universal-parametric-box-with-lid",
+      "status": "unverified_candidate",
+      "checked_on": null,
+      "intended_use": "Review prospective box/lid construction.",
+      "tags": [
+        "enclosure",
+        "lid"
+      ],
+      "license_status": "pending_item_terms",
+      "file_format": null,
+      "native_timeline": null,
+      "engineering_validation": "not_assessed"
+    },
+    {
+      "id": "printables-452573",
+      "title": "Rugged box with modular slots",
+      "kind": "community_model",
+      "url": "https://www.printables.com/model/452573-rugged-box-with-modular-slots-parametric-normal-he",
+      "status": "unverified_candidate",
+      "checked_on": null,
+      "intended_use": "Review prospective enclosure construction and slots.",
+      "tags": [
+        "enclosure",
+        "slots"
+      ],
+      "license_status": "pending_item_terms",
+      "file_format": null,
+      "native_timeline": null,
+      "engineering_validation": "not_assessed"
+    },
+    {
+      "id": "printables-109594",
+      "title": "Snap-fit parametric enclosure",
+      "kind": "community_model",
+      "url": "https://www.printables.com/model/109594-snap-fit-parametric-enclosure-fusion360",
+      "status": "unverified_candidate",
+      "checked_on": null,
+      "intended_use": "Review prospective latch geometry.",
+      "tags": [
+        "enclosure",
+        "snap-fit"
+      ],
+      "license_status": "pending_item_terms",
+      "file_format": null,
+      "native_timeline": null,
+      "engineering_validation": "not_assessed"
+    },
+    {
+      "id": "printables-323914",
+      "title": "Parametric cable clip with hinge",
+      "kind": "community_model",
+      "url": "https://www.printables.com/model/323914-parametric-cable-clip-w-hinge-print-in-place-f3d",
+      "status": "unverified_candidate",
+      "checked_on": null,
+      "intended_use": "Review prospective hinge and print-in-place construction.",
+      "tags": [
+        "hinge",
+        "fff"
+      ],
+      "license_status": "pending_item_terms",
+      "file_format": null,
+      "native_timeline": null,
+      "engineering_validation": "not_assessed"
+    },
+    {
+      "id": "grabcad",
+      "title": "GrabCAD Community Library",
+      "kind": "community_catalog",
+      "url": "https://grabcad.com/library",
+      "status": "unverified_candidate",
+      "checked_on": null,
+      "intended_use": "Find mechanical assembly examples and verify each item.",
+      "tags": [
+        "assembly"
+      ],
+      "license_status": "pending_item_terms",
+      "file_format": null,
+      "native_timeline": null,
+      "engineering_validation": "not_assessed"
+    },
+    {
+      "id": "scalecad",
+      "title": "ScaleCAD",
+      "kind": "community_catalog",
+      "url": "https://www.scalecad.net/",
+      "status": "unverified_candidate",
+      "checked_on": null,
+      "intended_use": "Find possible native Fusion models or scripts. Inspect code and terms before use.",
+      "tags": [
+        "native-cad"
+      ],
+      "license_status": "pending_item_terms",
+      "file_format": null,
+      "native_timeline": null,
+      "engineering_validation": "not_assessed"
+    },
+    {
+      "id": "mcmaster",
+      "title": "McMaster-Carr",
+      "kind": "supplier_catalog",
+      "url": "https://www.mcmaster.com/",
+      "status": "unverified_candidate",
+      "checked_on": null,
+      "intended_use": "Retrieve selected hardware by exact part number and verify against its spec.",
+      "tags": [
+        "fasteners",
+        "hardware"
+      ],
+      "license_status": "pending_item_terms",
+      "file_format": null,
+      "native_timeline": null,
+      "engineering_validation": "not_assessed"
+    },
+    {
+      "id": "traceparts",
+      "title": "TraceParts",
+      "kind": "supplier_catalog",
+      "url": "https://www.traceparts.com/",
+      "status": "unverified_candidate",
+      "checked_on": null,
+      "intended_use": "Locate manufacturer-component envelopes and verify the matching revision.",
+      "tags": [
+        "hardware",
+        "connectors"
+      ],
+      "license_status": "pending_item_terms",
+      "file_format": null,
+      "native_timeline": null,
+      "engineering_validation": "not_assessed"
+    }
+  ]
+}
